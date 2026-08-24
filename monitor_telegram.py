@@ -50,7 +50,7 @@ CHANNELS = configured_channels()
 
 def message_matches(text: str | None) -> bool:
     normalized_text = normalize(text or "")
-    return any(keyword in normalized_text for keyword in KEYWORDS)
+    return all(keyword in normalized_text for keyword in KEYWORDS)
 
 
 def extract_price(text: str | None) -> str | None:

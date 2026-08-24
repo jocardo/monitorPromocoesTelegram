@@ -15,7 +15,7 @@ pip install -r requirements.txt
 
 3. Copie `.env.example` para `.env` e preencha `API_ID`, `API_HASH` e `CANAIS`.
 
-`CANAIS` aceita usernames públicos, como `@ofertas`, ou IDs/entidades que sua conta consiga acessar. Separe vários canais por vírgula. Para várias buscas, separe `PALAVRAS_CHAVE` por vírgula.
+`CANAIS` aceita usernames públicos, como `@ofertas`, ou IDs/entidades que sua conta consiga acessar. Separe vários canais por vírgula. Separe `PALAVRAS_CHAVE` por vírgula; o alerta só será enviado quando todos os termos aparecerem na mesma mensagem.
 
 ## Execução
 
